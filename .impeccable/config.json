@@ -1,0 +1,28 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "docs/index.html",
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-17T01:08:25.686Z",
+        "reason": "Claude: #barfill sweep is an indeterminate scan-progress bar, visible only while a scan runs, off under reduced motion"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/index.html",
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-17T01:08:25.712Z",
+        "reason": "Claude: flagged nodes are full-width sticky rule bars and segmented controls whose buttons fill the group border by design (buttons carry 11px inline padding)"
+      }
+    ]
+  }
+}
