@@ -13,6 +13,7 @@ await fs.mkdir(docs, { recursive: true });
 for (const f of ['index.html', 'app.js']) {
   await fs.copyFile(path.join(root, 'public', f), path.join(docs, f));
 }
+await fs.cp(path.join(root, 'public', 'fonts'), path.join(docs, 'fonts'), { recursive: true });
 
 const [listings, state] = await Promise.all([loadListings(), loadState()]);
 const live = listings.filter(l => !l.gone);   // legacy flag from older corpora
